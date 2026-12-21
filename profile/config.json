@@ -1,0 +1,144 @@
+{
+  "username": "Shahriar811",
+  "headerName": "SHAHRIAR",
+  "fullName": "Md. Shahriar Hossain",
+  "role": "AI/ML researcher & Android developer building intelligent apps",
+  "location": "Dhaka, Bangladesh",
+  "avatar": "profile/avatar.jpg",
+  "avatarOptions": {
+    "crop": "top",
+    "contrast": 1.24,
+    "brightness": 1.02,
+    "zoom": 1.38,
+    "topBias": 0.04,
+    "vignette": true
+  },
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "tile": "#F3E5DD",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "accent": "#E1141A",
+      "accentStrong": "#9A0B10",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#F1E2DD", "#F5D0C9", "#F3A9A0", "#EC7067", "#DC3834", "#C21319", "#8E090E"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "tile": "#1C1012",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "accent": "#FF5A5E",
+      "accentStrong": "#E1141A",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#24100F", "#470C10", "#6E0F15", "#9A1218", "#C8141A", "#E83236", "#FF6E71"]
+    }
+  },
+  "about": [
+    {
+      "message": "building AI/ML research & native Android apps in Dhaka",
+      "date": "today"
+    },
+    {
+      "message": "learning advanced deep learning & transformers",
+      "date": "this week"
+    },
+    {
+      "message": "shipped Fokus, SCANit & P.R.I.S.M capstone IDS",
+      "date": "last month"
+    },
+    {
+      "message": "CSE undergraduate at North South University",
+      "date": "NSU"
+    },
+    {
+      "message": "tinkering with Arduino, OpenCV & open source",
+      "date": "side quests"
+    },
+    {
+      "message": "joined GitHub — Android, AI/ML & system design",
+      "date": "Sep 2023"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "PyTorch", "slug": "pytorch" },
+    { "name": "TensorFlow", "slug": "tensorflow" },
+    { "name": "Keras", "slug": "keras" },
+    { "name": "scikit-learn", "slug": "scikitlearn" },
+    { "name": "OpenCV", "slug": "opencv" },
+    { "name": "NumPy", "slug": "numpy" },
+    { "name": "Pandas", "slug": "pandas" },
+    { "name": "Kotlin", "slug": "kotlin" },
+    { "name": "Java", "slug": "openjdk" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "Flutter", "slug": "flutter" },
+    { "name": "MySQL", "slug": "mysql" },
+    { "name": "Git", "slug": "git" },
+    { "name": "Figma", "slug": "figma" },
+    { "name": "Blender", "slug": "blender" }
+  ],
+  "projects": [
+    {
+      "name": "P.R.I.S.M",
+      "url": "https://github.com/Shahriar811/P.R.I.S.M",
+      "description": "SDN & IoT intrusion detection combining ML, federated learning, RL, and explainable AI.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["Federated ML", "XAI", "IoT"]
+    },
+    {
+      "name": "Retinal Eye XAI",
+      "url": "https://github.com/Shahriar811/Explainable-AI-Based-Eye-Disease-Classification-Using-Retinal-Image",
+      "description": "10-class eye disease classification with CNNs, ViT, Grad-CAM++, FedAvg/FedProx, and FastAPI.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["Deep Learning", "Grad-CAM++", "Research"]
+    },
+    {
+      "name": "Solvix",
+      "url": "https://github.com/Shahriar811/Solvix",
+      "description": "Offline on-device AI assistant combining a local LLM and multimodal engine for Android.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "tags": ["Local LLM", "Android", "MIT"]
+    },
+    {
+      "name": "Fokus",
+      "url": "https://github.com/Shahriar811/Fokus",
+      "description": "Native Jetpack Compose Pomodoro companion with AMOLED mode and an animated bonsai tree.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "tags": ["Compose", "Android", "UI"]
+    }
+  ],
+  "links": [
+    {
+      "name": "LinkedIn",
+      "handle": "md-shahriar-hossain",
+      "url": "https://www.linkedin.com/in/md-shahriar-hossain-08433b290/",
+      "slug": "linkedin"
+    },
+    {
+      "name": "GitHub",
+      "handle": "@Shahriar811",
+      "url": "https://github.com/Shahriar811",
+      "slug": "github"
+    },
+    {
+      "name": "Kaggle",
+      "handle": "md.shahriarhossain811",
+      "url": "https://kaggle.com/md.shahriarhossain811",
+      "slug": "kaggle"
+    },
+    {
+      "name": "Email",
+      "handle": "mdshahriarhossain08",
+      "url": "mailto:mdshahriarhossain08@gmail.com",
+      "slug": "gmail"
+    }
+  ]
+}
