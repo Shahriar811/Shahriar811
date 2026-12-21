@@ -129,5 +129,3 @@
 </picture>
 
 </div>
-
-<!-- Sample data is shown on Stats, Languages, and Streak until the "Profile cards" GitHub Action runs. -->
